@@ -1,0 +1,16 @@
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Edad</th>
+      <th>Carrera</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let a of listaAlumnos">
+      <td>{{ a.nombre }}</td>
+      <td>{{ a.edad }}</td>
+      <td>{{ a.carrera }}</td>
+    </tr>
+  </tbody>
+</table>

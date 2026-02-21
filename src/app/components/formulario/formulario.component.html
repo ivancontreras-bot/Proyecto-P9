@@ -1,0 +1,21 @@
+<div class="card p-3">
+  <h4>Registrar Alumno</h4>
+  
+  <div class="mb-3">
+    <input [(ngModel)]="nuevoAlumno.nombre" placeholder="Nombre" class="form-control">
+  </div>
+  
+  <div class="mb-3">
+    <input [(ngModel)]="nuevoAlumno.edad" type="number" placeholder="Edad" class="form-control">
+  </div>
+  
+  <div class="mb-3">
+    <input [(ngModel)]="nuevoAlumno.carrera" placeholder="Carrera" class="form-control">
+  </div>
+  
+  <button (click)="agregar()" class="btn btn-success">Guardar en MongoDB</button>
+
+  <div *ngIf="mensajeError" class="alert alert-danger mt-3" role="alert" style="font-size: 0.9rem;">
+    <strong>¡Atención!</strong> {{ mensajeError }}
+  </div>
+</div>
